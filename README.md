@@ -1,4 +1,4 @@
-Hi, I'm Phuong. I'm a master's student at Aalto (Big Data and Large-Scale Computing). I like backend work, data systems and full-stack TypeScript.
+Hi, I'm Phuong. I'm a master's student at Aalto (Big Data and Large-Scale Computing). I like backend work and data systems.
 
 Before my master's I spent a year at Viomba, a startup in Helsinki, working on a web crawler that collected ad snapshots (TypeScript, NestJS, Puppeteer, MySQL, AWS).
 
